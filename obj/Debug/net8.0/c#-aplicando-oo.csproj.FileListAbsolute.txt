@@ -1,0 +1,14 @@
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/bin/Debug/net8.0/c#-aplicando-oo
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/bin/Debug/net8.0/c#-aplicando-oo.deps.json
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/bin/Debug/net8.0/c#-aplicando-oo.runtimeconfig.json
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/bin/Debug/net8.0/c#-aplicando-oo.dll
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/bin/Debug/net8.0/c#-aplicando-oo.pdb
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.GeneratedMSBuildEditorConfig.editorconfig
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.AssemblyInfoInputs.cache
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.AssemblyInfo.cs
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.csproj.CoreCompileInputs.cache
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.dll
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/refint/c#-aplicando-oo.dll
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.pdb
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/c#-aplicando-oo.genruntimeconfig.cache
+/home/daniel/projetcs/alura/csharp/c#-aplicando-oo/obj/Debug/net8.0/ref/c#-aplicando-oo.dll
